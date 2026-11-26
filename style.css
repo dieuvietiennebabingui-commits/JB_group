@@ -1,0 +1,268 @@
+/* ============================================
+   COULEURS ET POLICES
+   Palette du logo : bleu du globe, or, blanc.
+   Changez les valeurs ici : tout le site suit.
+   Attention : chaque ligne finit par un point-virgule ;
+   ============================================ */
+:root {
+  --fond: #f6f8fb;          /* fond des pages */
+  --texte: #0f2d55;         /* couleur du texte */
+  --texte-doux: #44546a;    /* texte secondaire */
+  --sombre: #0f2d55;        /* accueil et pied de page */
+  --accent: #1f5fa8;        /* petits titres sur fond clair */
+  --or: #d4af37;            /* boutons et accents sur fond sombre */
+  --bordure: #dde4ee;       /* traits fins autour des cartes */
+  --blanc: #ffffff;
+
+  --police-titre: "Space Grotesk", sans-serif;
+  --police-texte: "Inter", system-ui, sans-serif;
+}
+
+/* ============================================
+   BASE
+   ============================================ */
+* {
+  box-sizing: border-box; /* la largeur inclut les marges intérieures */
+}
+
+html {
+  scroll-behavior: smooth; /* défilement doux vers les sections */
+}
+
+body {
+  margin: 0;
+  font-family: var(--police-texte);
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--texte);
+  background: var(--fond);
+}
+
+h1, h2, h3 {
+  font-family: var(--police-titre);
+  line-height: 1.15;
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+/* Boîte centrée qui limite la largeur du contenu */
+.conteneur {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ============================================
+   BOUTON
+   ============================================ */
+.bouton {
+  display: inline-block;
+  padding: 12px 24px;
+  background: var(--or);
+  color: var(--sombre);
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.bouton:hover {
+  opacity: 0.9;
+}
+
+/* ============================================
+   EN-TÊTE (fond blanc pour le logo)
+   ============================================ */
+.entete {
+  background: var(--blanc);
+  border-bottom: 1px solid var(--bordure);
+}
+
+.entete__contenu {
+  display: flex;
+  flex-wrap: wrap;            /* passe à la ligne sur téléphone */
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 32px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+.logo {
+  display: block;
+  font-family: var(--police-titre);
+  font-weight: 700;
+  font-size: 20px;
+  letter-spacing: 0.08em;
+  color: var(--texte);
+}
+
+/* Taille du logo : changez la hauteur si besoin */
+.logo img {
+  display: block;
+  height: 56px;
+  width: auto;                /* garde les proportions */
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 20px;
+}
+
+.menu a {
+  color: var(--texte);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.menu a:hover {
+  color: var(--accent);
+}
+
+/* Le bouton du menu garde son style de bouton */
+.menu a.bouton {
+  color: var(--sombre);
+}
+
+/* ============================================
+   ACCUEIL (fond bleu foncé, texte clair)
+   ============================================ */
+.accueil {
+  background: var(--sombre);
+  color: var(--blanc);
+  padding: 80px 0 96px;
+}
+
+.accueil__gauche {
+  flex : 1 1 460px;
+  min-width : 0;
+}
+
+.accueil__grille {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 40px;
+}
+.accueil h1 {
+  max-width: 820px;
+  color: var(--blanc);
+  /* taille qui s'adapte à l'écran : minimum 36px, maximum 64px */
+  font-size: clamp(36px, 5.4vw, 64px);
+}
+
+.accueil__texte {
+  max-width: 620px;
+  font-size: 19px;
+  color: #c9d6e6;
+}
+
+/* Petit texte en majuscules au-dessus des titres */
+.sur-titre {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--or);
+}
+
+/* Sur fond clair, on utilise le bleu (l'or y serait peu lisible) */
+.sur-titre--couleur {
+  color: var(--accent);
+}
+
+/* ============================================
+   SECTIONS
+   ============================================ */
+.section {
+  padding: 80px 0;
+}
+
+.section--blanche {
+  background: var(--blanc);
+  border-top: 1px solid var(--bordure);
+  border-bottom: 1px solid var(--bordure);
+}
+
+.section h2 {
+  font-size: clamp(28px, 3.6vw, 42px);
+  margin: 8px 0 32px;
+}
+
+.texte-large {
+  max-width: 620px;
+  color: var(--texte-doux);
+  margin-bottom: 8px;
+}
+
+/* ============================================
+   CARTES DE SERVICES
+   ============================================ */
+.cartes {
+  display: flex;
+  flex-wrap: wrap;          /* les cartes passent à la ligne si pas de place */
+  gap: 20px;
+}
+
+.carte {
+  flex: 1 1 250px;          /* chaque carte fait au moins 250px de large */
+  background: var(--blanc);
+  border: 1px solid var(--bordure);
+  border-radius: 8px;
+  padding: 28px;
+}
+
+.carte h3 {
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.carte p {
+  color: var(--texte-doux);
+}
+
+/* ============================================
+   PIED DE PAGE
+   ============================================ */
+.pied {
+  background: var(--sombre);
+  color: #b5c3d6;
+  padding: 28px 0;
+  font-size: 14px;
+}
+/* ============ DIAPORAMA ============ */
+.diaporama {
+  position: relative;
+  flex: 1 1 380px;
+  min-width: 0;
+  aspect-ratio: 4 / 3;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--sombre);
+}
+
+.diapo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;      /* l'image remplit la zone sans se déformer */
+  opacity: 0;             /* cachée par défaut */
+  transition: opacity 1s ease;
+}
+
+.diapo.actif {
+  opacity: 3;             /* seule l'image active est visible */
+}
+
+/* Plus petit sur téléphone */
+@media (max-width: 600px) {
+  .diaporama {
+    height: 240px;
+  }
+}

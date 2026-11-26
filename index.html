@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<!-- Langue de la page : français -->
+<html lang="fr">
+<head>
+  <!-- Permet d'afficher correctement les accents -->
+  <meta charset="UTF-8">
+  <!-- Adapte la page à la largeur d'un téléphone -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Titre affiché dans l'onglet du navigateur -->
+  <title>JB GLOBAL GROUP</title>
+  <!-- Description affichée par Google sous le titre (à adapter) -->
+  <meta name="description" content="JB GLOBAL GROUP : [décrivez votre activité en une phrase].">
+
+  <!-- Polices Google Fonts (Space Grotesk pour les titres, Inter pour les textes) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- Lien vers votre fichier de style -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ============ EN-TÊTE : logo + menu ============ -->
+  <header class="entete">
+    <div class="conteneur entete__contenu">
+      <a href="#" class="logo">
+  <img src="images/logo.PNG.PNG" alt="JB GLOBAL GROUP">
+</a>
+      <!-- Les liens commençant par # font défiler jusqu'à la section qui a cet id -->
+      <nav class="menu">
+        <a href="#services">Services</a>
+        <a href="#apropos">À propos</a>
+        <a href="#contact" class="bouton">Nous contacter</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ ACCUEIL ============ -->
+    <section class="accueil">
+      <div class="conteneur accueil__grille">
+        <div class="accueil__gauche">
+        <p class="sur-titre">JB GLOBAL GROUP intervient dans les domaines de la santé publique , de l'Humanitaire, du développement social, de la technologie , de l'education, l'entrepeunariat, de l'investissement et du commerce.</p>
+        <!-- h1 = le titre principal, un seul par page -->
+        <h1>Batir aujourd'hui, 
+          transformer demain.</h1>
+        <p class="accueil__texte">JB GLOBAL GROUP est un groupe africain à vocation internationnale, fondé sur l'ambition de batir des solutions innovantes et durables dans plusieurs secteurs d'activité. Engagé dans développement économique, social et humanitaire, le groupe entend contribuer à la transformation des communautés et à l'amélioration des conditions de vie des populations. A travers sa vision, JB GLOBAL GROUP porte une ambition forte: "Batir aujourd'hui, transformer demain"</p>
+        <a href="#services" class="bouton">Découvrir nos services</a>
+        </div>
+        <div class="diaporama" aria-label="Nos domaines d'action">
+          <img src="images/photo1.JPG.JPG" alt="Décrivez la photo 1" class="diapo actif">
+          <img src="images/photo2.JPG.JPG" alt="Décrivez la photo 2" class="diapo">
+          <img src="images/photo3.JPG.JPG" alt="Décrivez la photo 3" class="diapo">
+       </div>
+      </div>
+    </section>
+    
+<!-- ============ DIAPORAMA ============ -->
+
+
+    <!-- ============ SERVICES ============ -->
+    <!-- id="services" : c'est la cible du lien du menu -->
+    <section id="services" class="section">
+      <div class="conteneur">
+        <p class="sur-titre sur-titre--couleur">Nos services</p>
+        <h2>Ce que nous faisons pour vous</h2>
+
+        <!-- Chaque "carte" = un service. Copiez-collez un bloc pour en ajouter. -->
+        <div class="cartes">
+
+          <article class="carte">
+            <h3>Santé publique</h3>
+            <p>Promotion de la santé, prévention et initiative sanitaire.</p>
+          </article>
+
+          <article class="carte">
+            <h3>Technologie et innovation</h3>
+            <p>Solutions numériques et innovation au service du développement.</p>
+          </article>
+
+          <article class="carte">
+            <h3>Education et formation</h3>
+            <p>Renforcement des compétences et accès au savoir.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ À PROPOS ============ -->
+    <section id="apropos" class="section section--blanche">
+      <div class="conteneur">
+        <p class="sur-titre sur-titre--couleur">À propos</p>
+        <h2>Qui sommes-nous ?</h2>
+        <p class="texte-large">JB GLOBAL GROUP-Batir aujourd'hui, transformer demain.
+          JB GLOBAL GROUP est un groupe africain à vocation internationale, animé par une ambition: participer activement au développement économique et social de l'Afrique à travers des initiatives innovantes, responsable et durable.
+          Notre vision repose sur la conviction que l'entrepeunariat, l'innovation technologique et l'engagement humanitaire peuvent contribuer à construire un avenir meilleur.C'est pourquoi nous developpons une approche multisectorielle autour de trois grand domaines:la santé publique, le social et l'humanitaire, ainsi que la technologie et la transformation.
+          Plus qu'un groupe d'entreprises, JB GLOBAL GROUP aspire à devenir un acteur engagé du changement, en plaçant l'humain, l'innovation et le progrès au coeur de ses initiatives.
+          Notre ambition : batir des solutions aujourd'hui pour transformer les réalités de demain.</p>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section">
+      <div class="conteneur">
+        <p class="sur-titre sur-titre--couleur">Contact</p>
+        <h2>Parlons de votre projet</h2>
+        <p class="texte-large">E-mail : dieuvietiennebabingui@gmail.com</p>
+        <p class="texte-large">Téléphone : 06-815-31-37</p>
+        <p class="texte-large">Adresse : not notified</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ PIED DE PAGE ============ -->
+  <footer class="pied">
+    <div class="conteneur">
+      <p>© 2026 JB GLOBAL GROUP. Tous droits réservés.</p>
+    </div>
+  </footer>
+<script>
+  console.log("script chargé");
+
+
+const diapos = document.querySelectorAll(".diapo");
+let courante = 0
+
+
+setInterval(() => {
+    
+  diapos[courante].classList.remove("actif");
+  courante = (courante + 1) % diapos.length;
+  diapos[courante].classList.add("actif");
+}, 4000);
+</script>
+
+</body>
+</html>
